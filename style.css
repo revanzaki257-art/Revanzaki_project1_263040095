@@ -1,0 +1,12 @@
+:root{
+  --bg:#0B1117; --panel:#131C26; --line:#223041;
+  --text:#E4EBF2; --muted:#8FA1B5; --amber:#FFA726;
+  --head:"Archivo","Arial Black",sans-serif;
+  --body:"IBM Plex Sans",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1.05rem/1.65 var(--body)}
+a{color:var(--amber)}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
