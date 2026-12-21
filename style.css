@@ -61,3 +61,11 @@ h3{font:700 1.15rem var(--head);margin:0 0 .4rem}
 .tag{font:500 .8rem var(--mono);color:var(--muted)}
 .links a{margin-right:1rem;font-weight:500}
 .links.big a{font-size:1.15rem}
+
+/* Timeline */
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.timeline li{padding:.5rem 0 .9rem 1.4rem;position:relative}
+.timeline li::before{content:"";position:absolute;left:-6px;top:1rem;width:10px;height:10px;border-radius:50%;background:var(--amber)}
+.timeline strong{display:block;font-family:var(--mono);font-weight:500;color:var(--amber)}
+
+footer{padding:2rem;text-align:center;color:var(--muted);border-top:1px solid var(--line);font-family:var(--mono);font-size:.85rem}
