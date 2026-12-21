@@ -53,3 +53,11 @@ h3{font:700 1.15rem var(--head);margin:0 0 .4rem}
 .tools,.meta{font:400 .85rem var(--mono);color:var(--amber)}
 .also{margin-top:1.5rem;color:var(--muted);font-family:var(--mono);font-size:.9rem}
 
+/* Case file */
+.case{border-left:4px solid var(--line)}
+.case:has(.high){border-left-color:#FF5252}
+.case:has(.med){border-left-color:var(--amber)}
+.case:has(.low){border-left-color:#4FC3F7}
+.tag{font:500 .8rem var(--mono);color:var(--muted)}
+.links a{margin-right:1rem;font-weight:500}
+.links.big a{font-size:1.15rem}
