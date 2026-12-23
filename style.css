@@ -29,3 +29,12 @@
     --med: #ffc166;
     --low: #7fd8a6;
   }
+  }
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font: 400 1rem/1.65 "IBM Plex Sans", system-ui, sans-serif;
+}
