@@ -38,3 +38,64 @@ body {
   color: var(--text);
   font: 400 1rem/1.65 "IBM Plex Sans", system-ui, sans-serif;
 }
+a { color: var(--accent); }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+.top, main, footer { width: min(1040px, 100% - 2.5rem); margin-inline: auto; }
+
+/* Navigasi */
+.top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: .75rem;
+  padding: 1.25rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.top a { text-decoration: none; color: var(--text); }
+.top a:hover { color: var(--accent); }
+.top .brand { font-family: "IBM Plex Mono", monospace; font-weight: 500; }
+nav { display: flex; flex-wrap: wrap; gap: 1.25rem; }
+
+/* Hero */
+.hero {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
+  gap: 3rem;
+  align-items: center;
+  padding: 4rem 0;
+}
+.photo {
+  display: block;
+  width: clamp(140px, 40vw, 200px);
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 50%;
+  border: 4px solid var(--accent);
+  margin-bottom: 1.5rem;
+}
+h1, h2, h3 { font-family: "Archivo", system-ui, sans-serif; line-height: 1.15; }
+h1 {
+  font-size: clamp(3.5rem, 11vw, 6.5rem);
+  font-weight: 800;
+  line-height: .95;
+  margin: .25rem 0 1.25rem;
+}
+h2 { font-size: 2rem; margin-bottom: 1.5rem; }
+h3 { font-size: 1.15rem; margin-bottom: .5rem; }
+.role { color: var(--accent); font-weight: 500; }
+.lead { max-width: 48ch; color: var(--muted); margin-bottom: 1.75rem; }
+
+.btn {
+  display: inline-block;
+  padding: .7rem 1.3rem;
+  margin: 0 .5rem .5rem 0;
+  border: 2px solid var(--accent);
+  border-radius: 6px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 500;
+  text-decoration: none;
+}
