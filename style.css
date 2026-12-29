@@ -153,3 +153,13 @@ code b { color: var(--term-prompt); }
   padding: .9rem 0;
   border-bottom: 1px solid var(--line);
 }
+
+footer { padding: 2rem 0; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+
+@media (max-width: 520px) {
+  .timeline li { grid-template-columns: 1fr; gap: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .cursor { animation: none; }
+}
